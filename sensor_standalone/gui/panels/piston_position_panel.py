@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 PistonPositionPanel - Control panel for the "Piston Position" mode.
 

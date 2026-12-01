@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Project store: portable folder with SQLite + copied sensor/winch files."""
 from __future__ import annotations
 

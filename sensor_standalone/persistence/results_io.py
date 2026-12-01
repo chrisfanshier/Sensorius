@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """SQLite persistence for analysis results (replaces sensor_analysis_results)."""
 from __future__ import annotations
 

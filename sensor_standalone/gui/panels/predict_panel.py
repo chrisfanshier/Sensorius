@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """PredictPanel - forward recoil prediction what-if mode."""
 from __future__ import annotations
 

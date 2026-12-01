@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 Calibration builder - generates DepthCalibration from collected statistics.
 

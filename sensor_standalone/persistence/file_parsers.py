@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Self-contained sensor and winch file parsers (no repo imports)."""
 from __future__ import annotations
 

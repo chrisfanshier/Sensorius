@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 StatisticsTableView - Table for collecting statistics in Create Calibration mode.
 """

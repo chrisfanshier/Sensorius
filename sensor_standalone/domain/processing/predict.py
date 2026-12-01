@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 Forward recoil / freefall prediction from a population regression calibration.
 

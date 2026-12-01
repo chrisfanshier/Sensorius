@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Load sensor files from a project folder into SensorData."""
 from __future__ import annotations
 

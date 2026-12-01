@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 RecoilCalibration - population regression artifact for forward recoil prediction.
 """

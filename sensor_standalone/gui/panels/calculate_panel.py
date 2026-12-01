@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 CalculatePanel - Control panel for the "Calculate" analysis mode.
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Build time-relative actual sensor traces for Predict-mode overlay."""
 from __future__ import annotations
 

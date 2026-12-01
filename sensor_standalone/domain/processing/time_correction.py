@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 Time correction processing - heave-based cross-correlation method.
 

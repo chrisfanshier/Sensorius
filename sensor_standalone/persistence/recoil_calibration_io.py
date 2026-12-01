@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 Recoil calibration IO - load/save recoil prediction calibration JSON files.
 """

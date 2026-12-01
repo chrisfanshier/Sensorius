@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Project-backed winch loading (ported from sensor_tool winch_loader)."""
 from __future__ import annotations
 

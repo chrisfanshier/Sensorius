@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 TimeOffsetPanel - Control panel for the "Time Offset" mode.
 

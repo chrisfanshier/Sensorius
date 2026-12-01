@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 WinchTripDetection — detect trip from a rapid drop in a winch telemetry series.
 

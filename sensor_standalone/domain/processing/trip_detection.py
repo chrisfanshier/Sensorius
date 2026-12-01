@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 TripDetectionProcessor - Detect the trip point where sensors diverge.
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 SensorData - Core domain model wrapping a DataFrame with sensor metadata.
 

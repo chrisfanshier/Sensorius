@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """PyQtGraph secondary view for Predict mode recoil curves."""
 from __future__ import annotations
 

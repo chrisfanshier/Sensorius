@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Main window: project management + Data Manager / Analysis tabs."""
 import os
 import sys

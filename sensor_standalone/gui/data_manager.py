@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Data Manager — cruises, cores, sensor files, and winch files."""
 from __future__ import annotations
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Winch ship presets (copied from sediment_app config.WINCH_FORMATS)."""
 
 WINCH_FORMATS = {

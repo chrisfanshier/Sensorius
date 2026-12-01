@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 TripDetectorPanel - Control panel for the "Trip Detector" mode.
 

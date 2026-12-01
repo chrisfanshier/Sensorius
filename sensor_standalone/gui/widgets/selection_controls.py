@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 SelectionControls - Reusable selection toggle + info display widget.
 """

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 PistonAnalysisPanel - Control panel for the "Piston Analysis" mode.
 """

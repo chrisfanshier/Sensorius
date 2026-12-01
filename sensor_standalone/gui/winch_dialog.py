@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Winch file import dialog.
 
 Qt port of the Streamlit winch ingestion flow (``add_data_file.py`` /

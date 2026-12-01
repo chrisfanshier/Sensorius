@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """
 CalibrationPlotView - Secondary plot showing regression results for each sensor pair.
 

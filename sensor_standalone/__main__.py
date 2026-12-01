@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Oregon State University. All rights reserved.
+
 """Sensorius standalone entry point: python -m sensor_standalone"""
 import sys
 

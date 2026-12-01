@@ -74,4 +74,6 @@ PyInstaller packaging is deferred; use the launcher for now.
 
 Sensorius was created and is led by Chris Fanshier. If you use it in your work, please cite it as:
 
-> Fanshier, C. (2026). *Sensorius* (Version 1.0.2) [Computer software]. GitHub. https://github.com/chrisfanshier/Sensorius
+> Fanshier, C. (2026). *Sensorius* (Version 1.0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24733962
+
+For all versions, use the concept DOI: https://doi.org/10.5281/zenodo.24733961

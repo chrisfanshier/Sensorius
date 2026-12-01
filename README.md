@@ -69,3 +69,9 @@ print('ok GUI smoke')
 | Core metadata field | `persistence/project.py` + `gui/data_manager.py` |
 
 PyInstaller packaging is deferred; use the launcher for now.
+
+## Citation
+
+Sensorius was created and is led by Chris Fanshier. If you use it in your work, please cite it as:
+
+> Fanshier, C. (2026). *Sensorius* (Version 1.0.1) [Computer software]. GitHub. https://github.com/chrisfanshier/Sensorius

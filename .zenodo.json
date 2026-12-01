@@ -1,0 +1,20 @@
+{
+  "title": "Sensorius",
+  "upload_type": "software",
+  "description": "Portable desktop application for analyzing jumbo piston coring deployments using sensor data and winch records. Features include depth/time correction, trip detection, piston geometry, winch alignment, deployment calculations, built-in metadata entry, and native file uploads.",
+  "creators": [
+    {
+      "name": "Fanshier, Chris"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "coring",
+    "piston coring",
+    "sensor analysis",
+    "winch data",
+    "desktop software"
+  ],
+  "language": "eng"
+}
